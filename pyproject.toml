@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "gcp-event-driven-data-pipeline"
+version = "1.0.0"
+requires-python = ">=3.12"
+description = "Event-driven data pipeline for user activity analytics on GCP"
+readme = "README.md"
+license = {text = "MIT"}
+
+dependencies = [
+    "google-cloud-bigquery>=3.13,<4",
+    "google-cloud-pubsub>=2.18,<3",
+    "google-cloud-logging>=3.8,<4",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0",
+    "ruff>=0.4",
+]
+
+[tool.setuptools.packages.find]
+include = ["functions*"]

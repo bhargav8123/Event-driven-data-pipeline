@@ -1,0 +1,72 @@
+[
+  {
+    "user_id": "user_00042",
+    "event_type": "login",
+    "timestamp": "2026-04-27T10:15:30+00:00",
+    "device": "mobile",
+    "location": "New York, US"
+  },
+  {
+    "user_id": "user_00107",
+    "event_type": "page_view",
+    "timestamp": "2026-04-27T10:16:05+00:00",
+    "device": "web",
+    "location": "London, UK"
+  },
+  {
+    "user_id": "user_00042",
+    "event_type": "click",
+    "timestamp": "2026-04-27T10:17:22+00:00",
+    "device": "mobile",
+    "location": "New York, US"
+  },
+  {
+    "user_id": "user_00042",
+    "event_type": "add_to_cart",
+    "timestamp": "2026-04-27T10:18:45+00:00",
+    "device": "mobile",
+    "location": "New York, US"
+  },
+  {
+    "user_id": "user_00042",
+    "event_type": "purchase",
+    "timestamp": "2026-04-27T10:20:11+00:00",
+    "device": "mobile",
+    "location": "New York, US"
+  },
+  {
+    "user_id": "user_00203",
+    "event_type": "signup",
+    "timestamp": "2026-04-27T10:21:00+00:00",
+    "device": "desktop",
+    "location": "Berlin, DE"
+  },
+  {
+    "user_id": "user_00203",
+    "event_type": "login",
+    "timestamp": "2026-04-27T10:21:30+00:00",
+    "device": "desktop",
+    "location": "Berlin, DE"
+  },
+  {
+    "user_id": "user_00107",
+    "event_type": "search",
+    "timestamp": "2026-04-27T10:22:10+00:00",
+    "device": "web",
+    "location": "London, UK"
+  },
+  {
+    "user_id": "user_00350",
+    "event_type": "page_view",
+    "timestamp": "2026-04-27T10:23:45+00:00",
+    "device": "tablet",
+    "location": "Tokyo, JP"
+  },
+  {
+    "user_id": "user_00107",
+    "event_type": "logout",
+    "timestamp": "2026-04-27T10:30:00+00:00",
+    "device": "web",
+    "location": "London, UK"
+  }
+]

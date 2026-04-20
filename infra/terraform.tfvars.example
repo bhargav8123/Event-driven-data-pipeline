@@ -1,0 +1,21 @@
+project_id  = "your-gcp-project-id"
+region      = "us-central1"
+environment = "dev"
+
+# Pub/Sub
+pubsub_topic_name         = "user-activity-events"
+pubsub_subscription_name  = "user-activity-events-sub"
+pubsub_dlq_topic_name     = "user-activity-events-dlq"
+
+# BigQuery
+bq_dataset_id         = "user_activity"
+bq_table_id           = "events"
+bq_data_retention_days = 365
+
+# Cloud Function
+cloud_function_name          = "event-processor"
+cloud_function_runtime       = "python312"
+cloud_function_memory        = 256
+cloud_function_timeout       = 120
+cloud_function_max_instances = 10
+cloud_function_min_instances = 0
